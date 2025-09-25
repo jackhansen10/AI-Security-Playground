@@ -1,0 +1,41 @@
+# AI Security Defense Project - Cursor Rules
+
+## Project Context
+This is an AI security research and education project focused on prompt injection detection and prevention.
+
+## Development Guidelines
+- Use TypeScript for all new code with strict type checking
+- Prioritize security in every implementation decision
+- Follow defensive programming practices
+- Include comprehensive error handling and input validation
+- Write unit tests for all security-related functions
+- Use functional React components with hooks
+- Implement proper logging for all security events
+
+## Code Style
+- Use Tailwind CSS for styling
+- Prefer composition over inheritance
+- Use descriptive variable and function names
+- Add JSDoc comments for complex functions
+- Keep functions small and focused (max 20 lines when possible)
+
+## Security Focus Areas
+- Input sanitization and validation
+- Output filtering and validation
+- Rate limiting and abuse prevention
+- Threat detection and classification
+- Secure API design
+- Proper error handling without information leakage
+
+## File Naming Conventions
+- Components: PascalCase (e.g., ThreatDetector.tsx)
+- Utilities: camelCase (e.g., inputSanitizer.ts)
+- Test files: *.test.ts or *.spec.ts
+- Types: PascalCase interfaces (e.g., SecurityThreat)
+
+## When generating code:
+- Always include proper TypeScript types
+- Add error boundaries for React components
+- Implement proper loading and error states
+- Include comprehensive input validation
+- Add security-focused comments explaining defensive measures
