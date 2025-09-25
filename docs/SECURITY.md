@@ -1,6 +1,6 @@
 # Security Best Practices
 
-This document outlines security best practices for the AI Prompt Injection Defense Framework.
+This document outlines security best practices for the AI Security Playground research platform.
 
 ## 🛡️ Core Security Principles
 

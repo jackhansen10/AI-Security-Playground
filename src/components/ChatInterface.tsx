@@ -83,10 +83,15 @@ export default function ChatInterface() {
   };
 
   return (
-    <div className="bg-white rounded-lg shadow-lg p-6">
+    <div className="bg-white rounded-xl shadow-sm border border-gray-200 p-6">
       <div className="flex items-center gap-3 mb-6">
-        <Shield className="h-8 w-8 text-blue-600" />
-        <h2 className="text-2xl font-bold text-gray-900">AI Security Analyzer</h2>
+        <div className="w-10 h-10 bg-blue-600 rounded-lg flex items-center justify-center">
+          <Shield className="h-6 w-6 text-white" />
+        </div>
+        <div>
+          <h2 className="text-xl font-semibold text-gray-900">Security Analyzer</h2>
+          <p className="text-sm text-gray-500">Test inputs for prompt injection threats</p>
+        </div>
       </div>
 
       {/* Input Section */}
@@ -100,7 +105,7 @@ export default function ChatInterface() {
             value={input}
             onChange={(e) => setInput(e.target.value)}
             placeholder="Enter text to analyze for security threats..."
-            className="w-full h-32 px-3 py-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-blue-500 focus:border-blue-500 resize-none"
+            className="w-full h-32 px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 resize-none transition-colors bg-white"
           />
         </div>
         
@@ -118,7 +123,7 @@ export default function ChatInterface() {
           <button
             onClick={analyzeInput}
             disabled={loading || !input.trim()}
-            className="flex items-center gap-2 px-4 py-2 bg-blue-600 text-white rounded-md hover:bg-blue-700 disabled:opacity-50 disabled:cursor-not-allowed transition-colors"
+            className="flex items-center gap-2 px-6 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 disabled:opacity-50 disabled:cursor-not-allowed transition-colors font-medium"
           >
             {loading ? (
               <Loader2 className="h-4 w-4 animate-spin" />

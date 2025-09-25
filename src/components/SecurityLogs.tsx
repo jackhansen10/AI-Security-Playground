@@ -143,10 +143,15 @@ export default function SecurityLogs() {
 
   if (isLoading) {
     return (
-      <div className="bg-white rounded-lg shadow-lg p-6">
+      <div className="bg-white rounded-xl shadow-sm border border-gray-200 p-6">
         <div className="flex items-center gap-3 mb-6">
-          <Clock className="h-8 w-8 text-blue-600" />
-          <h2 className="text-2xl font-bold text-gray-900">Security Logs</h2>
+          <div className="w-10 h-10 bg-orange-600 rounded-lg flex items-center justify-center">
+            <Clock className="h-6 w-6 text-white" />
+          </div>
+          <div>
+            <h2 className="text-xl font-semibold text-gray-900">Security Logs</h2>
+            <p className="text-sm text-gray-500">Recent security events</p>
+          </div>
         </div>
         <div className="flex items-center justify-center h-64">
           <div className="animate-spin rounded-full h-8 w-8 border-b-2 border-blue-600"></div>
@@ -156,11 +161,16 @@ export default function SecurityLogs() {
   }
 
   return (
-    <div className="bg-white rounded-lg shadow-lg p-6">
+    <div className="bg-white rounded-xl shadow-sm border border-gray-200 p-6">
       <div className="flex items-center justify-between mb-6">
         <div className="flex items-center gap-3">
-          <Clock className="h-8 w-8 text-blue-600" />
-          <h2 className="text-2xl font-bold text-gray-900">Security Logs</h2>
+          <div className="w-10 h-10 bg-orange-600 rounded-lg flex items-center justify-center">
+            <Clock className="h-6 w-6 text-white" />
+          </div>
+          <div>
+            <h2 className="text-xl font-semibold text-gray-900">Security Logs</h2>
+            <p className="text-sm text-gray-500">Recent security events</p>
+          </div>
         </div>
         <div className="text-sm text-gray-500">
           {filteredLogs.length} of {logs.length} events
